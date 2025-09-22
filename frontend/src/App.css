@@ -1,0 +1,117 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+textarea {
+  width: 90%;
+  height: 100px;
+  margin: 10px 0;
+  padding: 10px;
+  font-family: monospace;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #888;
+  cursor: not-allowed;
+}
+
+.result-box {
+  margin-top: 20px;
+  text-align: left;
+  background: #f4f4f4;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* index.css or App.css */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f7f8fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+textarea, input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  resize: vertical;
+  transition: all 0.2s ease-in-out;
+}
+
+textarea:focus, input:focus {
+  outline: none;
+  border-color: #4f46e5; /* soft blue */
+  box-shadow: 0 0 5px rgba(79, 70, 229, 0.5);
+}
+
+button {
+  padding: 12px 25px;
+  background-color: #4f46e5; /* blue */
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #3730a3;
+  transform: scale(1.05);
+}
+
+.result-box {
+  background-color: #f1f5f9; /* light gray */
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 5px solid #4f46e5; /* highlight color */
+  margin-top: 20px;
+  font-family: monospace;
+  white-space: pre-wrap;
+}
+
+.result-title {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+.result-box {
+  transform: translateY(20px);
+  opacity: 0;
+  animation: fadeIn 0.3s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
